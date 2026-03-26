@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joset\\OneDrive\\Escritorio\\AquaLink 2.0\\PruebaBoxBlack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A57C9D0-BCAF-4858-A428-BC9E431F9A4B}|PruebaBoxBlack.csproj|c:\\users\\joset\\onedrive\\escritorio\\aqualink 2.0\\pruebaboxblack\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A57C9D0-BCAF-4858-A428-BC9E431F9A4B}|PruebaBoxBlack.csproj|solutionrelative:test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\AquaLink 2.0\\PruebaBoxBlack\\Test1.cs",
+              "RelativeDocumentMoniker": "Test1.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\AquaLink 2.0\\PruebaBoxBlack\\Test1.cs*",
+              "RelativeToolTip": "Test1.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:48:24.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
